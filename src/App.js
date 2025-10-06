@@ -17,7 +17,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/crear" element={<CrearEditar />} />
-          <Route path="/editar" element={<CrearEditar />} />
+          <Route path="/editar/:id" element={<CrearEditar />} />
           <Route path="/detalle/:id" element={<Detalle />} />
         </Routes>
       </main>
